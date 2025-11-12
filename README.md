@@ -26,3 +26,4 @@ This project includes java related libraries, runtimes etc... that is not availa
 ```
 
 ## Head on to main project [:coffee: nvim-java](https://github.com/nvim-java/nvim-java)
+# nvim-james-mason-registry
